@@ -1,0 +1,637 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f0f0f0;
+}
+/* Menú lateral izquierdo */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background-color: #1c1c1c;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 30px 15px;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Lista del menú */
+.navbar {
+    list-style: none;
+}
+
+.navbar li {
+    margin-bottom: 15px;
+}
+
+.navbar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el ratón */
+.navbar a:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Contenido centrado */
+.contenido {
+    margin-left: 220px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+}
+
+/* Títulos */
+.contenido h1 {
+    font-size: 40px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.contenido h2 {
+    font-size: 23px;
+    color: #007bff;
+    margin-bottom: 30px;
+}
+
+/* Párrafos */
+.contenido p {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* Pie de página */
+footer {
+    margin-top: 40px;
+    color: #666;
+}
+
+/* Cuadrícula de marcas */
+.marcas {
+    display: grid;
+    grid-template-columns: repeat(2, 180px);
+    gap: 25px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* Tarjetas de marcas */
+.marca {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Imágenes */
+.marca img {
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* Nombre de cada marca */
+.marca p {
+    font-weight: bold;
+    margin-top: 10px;
+    color: #222;
+}
+
+/* Fondo del circuito del Jarama */
+.pagina-modelos {
+    background-image: url("imagenes/jarama.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Contenido principal */
+.contenido {
+    margin-left: 220px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+}
+
+/* Fondo semitransparente para los textos */
+.contenido section {
+    background-color: rgba(255, 255, 255, 0.88);
+    padding: 35px;
+    border-radius: 15px;
+    max-width: 750px;
+}
+
+/* Menú lateral */
+.sidebar {
+    z-index: 10;
+}
+
+/* Cuadro semitransparente del contenido */
+.pagina-caracteristicas .contenido section {
+    background-color: rgba(255, 255, 255, 0.88);
+    padding: 35px;
+    border-radius: 15px;
+    max-width: 750px;
+}
+
+
+/* Secciones de la página */
+.seccion {
+    margin-top: 40px;
+    width: 100%;
+    max-width: 850px;
+}
+
+/* Imagen del circuito */
+.foto-jarama {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 20px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Marcas favoritas */
+.marcas {
+    display: grid;
+    grid-template-columns: repeat(2, 180px);
+    gap: 25px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.marca {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.marca img {
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.marca p {
+    font-weight: bold;
+    margin-top: 10px;
+    color: #222;
+}
+
+/* Curiosidades */
+.curiosidades {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.curiosidades p {
+    margin-bottom: 15px;
+}
+
+/* Pie de página */
+footer {
+    margin-top: 50px;
+    padding: 25px;
+    width: 100%;
+    background-color: #222;
+    color: white;
+    border-radius: 10px;
+}
+
+footer p {
+    color: white !important;
+    margin: 8px;
+    font-size: 14px;
+}
+
+
+/* Galería de vehículos */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 850px;
+    margin-top: 35px;
+}
+
+/* Tarjetas */
+.vehiculo {
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.vehiculo:hover {
+    transform: translateY(-5px);
+}
+
+/* Fotografías */
+.vehiculo img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Títulos */
+.vehiculo h2 {
+    color: #007bff;
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+/* Descripciones */
+.vehiculo p {
+    color: #444;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* ===== PÁGINA DE CONTACTO ===== */
+
+.pagina-contacto {
+    background: linear-gradient(135deg, #101820, #1c2b3a);
+    min-height: 100vh;
+}
+
+.pagina-contacto .contacto-container {
+    width: 90%;
+    max-width: 1050px;
+    margin: 40px auto;
+}
+
+.contacto-intro {
+    text-align: center;
+    color: white;
+    margin-bottom: 35px;
+}
+
+.etiqueta-contacto {
+    color: #00aaff;
+    font-weight: 700;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.contacto-intro h1 {
+    font-size: 38px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.contacto-intro p {
+    text-align: center;
+    color: #1e7bdf;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 10px auto;
+}
+
+.contacto-tarjeta {
+    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+}
+
+.contacto-info {
+    text-align: center;
+    background: linear-gradient(145deg, #0066aa, #00345b);
+    color: white;
+    padding: 40px 30px;
+}
+
+.contacto-info h2,
+.formulario-contacto h2 {
+    text-align: center;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.contacto-info > p {
+    text-align: center;
+    color: #dceeff;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.dato-contacto {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.icono {
+    text-align: center;
+    font-size: 25px;
+}
+
+.dato-contacto strong {
+    text-align: center;
+    font-size: 14px;
+    text-align: center;
+}
+
+.dato-contacto p {
+    text-align: center;
+    color: #dceeff;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.frase-contacto {
+    border-left: 3px solid #00c3ff;
+    padding-left: 15px;
+    margin-top: 45px;
+    font-style: italic;
+    color: #dceeff;
+}
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    gap: 12px;
+}
+
+.formulario-contacto h2 {
+    color: #172b3d;
+    margin-bottom: 15px;
+}
+
+.formulario-contacto label {
+    color: #34495e;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #d5dce3;
+    border-radius: 8px;
+    background: #f7f9fb;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto textarea:focus {
+    border-color: #008cff;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(0,140,255,0.12);
+}
+
+.formulario-contacto textarea {
+    resize: vertical;
+}
+
+.formulario-contacto button {
+    margin-top: 12px;
+    padding: 15px;
+    background: linear-gradient(90deg, #007bff, #00aaff);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulario-contacto button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(0,123,255,0.3);
+}
+
+.volver-inicio {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+.volver-inicio:hover {
+    color: #00aaff;
+}
+
+/* ===== CARACTERÍSTICAS ===== */
+
+.pagina-caracteristicas {
+    background: linear-gradient(135deg, #929199, #26394d);
+}
+
+.titulo-caracteristicas {
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    margin: 30px 0 15px;
+}
+
+.subtitulo-caracteristicas {
+    color: #d0dce8;
+    text-align: center;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+.coches-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 950px;
+}
+
+.coche-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.coche-card:hover {
+    transform: translateY(-6px);
+}
+
+.coche-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.coche-info {
+    padding: 20px;
+}
+
+.coche-info h2 {
+    color: #007bff;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.descripcion {
+    color: #555;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.coche-info ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.coche-info li {
+    color: #333;
+    font-size: 13px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.volver-inicio {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin-top: 30px;
+}
+
+.volver-inicio:hover {
+    color: #00aaff;
+}
+
+@media (max-width: 750px) {
+    .coches-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-caracteristicas {
+        font-size: 23px;
+    }
+    
+}
+/* Fondo solamente para la página Caracteristicas */
+.pagina-caracteristicas {
+    background-image: url("imagenes/motores.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Cuadro semitransparente del caracteristicas */
+.pagina-caracteristicas .contenido section {
+    background-color: rgba(255, 255, 255, 0.88);
+    padding: 35px;
+    border-radius: 15px;
+    max-width: 750px;
+}
+
+
+/* Fondo solamente para la página index */
+.pagina-index {
+    background-image: url("imagenes/contacto1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Cuadro semitransparente del index */
+.pagina-index .contenido section {
+    background-color: rgba(255, 255, 255, 0.88);
+    padding: 35px;
+    border-radius: 15px;
+    max-width: 750px;
+}
+
+/* Fondo solamente para la página index */
+.pagina-index {
+    background-image: url("imagenes/contacto1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Cuadro semitransparente del index */
+.pagina-index .contenido section {
+    background-color: rgba(255, 255, 255, 0.88);
+    padding: 35px;
+    border-radius: 15px;
+    max-width: 750px;
+}
+
+/* Fondo solamente para la pagina contacto */
+.pagina-contacto {
+    background-image: url("imagenes/contacto2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Cuadro semitransparente del contacto */
+.pagina-contacto .contenido section {
+    background-color: rgba(255, 255, 255, 0.88);
+    padding: 35px;
+    border-radius: 15px;
+    max-width: 750px;
+}

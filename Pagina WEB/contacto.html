@@ -1,0 +1,117 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Mi Garaje Privado</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="pagina-contacto">
+
+    <nav class="sidebar">
+        <h2>MI GARAJE</h2>
+
+        <ul class="navbar">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="modelos.html">Modelos</a></li>
+            <li><a href="caracteristicas.html">Caracteristicas</a></li>
+            <li><a href="contacto.html" class="activo">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenido">
+
+        <section class="contacto-container">
+
+            <div class="contacto-intro">
+                <span class="etiqueta-contacto">MI GARAJE PRIVADO</span>
+
+                <h1>HABLEMOS DE MOTOR</h1>
+
+                <p>
+                    ¿Compartes mi pasión por los coches y las motos?
+                    ¿Tienes alguna pregunta, sugerencia o simplemente
+                    quieres hablar del mundo del motor?
+                </p>
+
+                <p>
+                    ¡Estaré encantado de escucharte!
+                </p>
+            </div>
+
+            <div class="contacto-tarjeta">
+
+                <div class="contacto-info">
+                    <h2>CONTACTA CONMIGO</h2>
+
+                    <p>
+                        Rellena el formulario y cuéntame lo que quieras.
+                        Me pondré en contacto contigo lo antes posible.
+                    </p>
+
+                    <div class="dato-contacto">
+                        <span class="icono">✉</span>
+                        <div>
+                            <strong>Correo electrónico</strong>
+                            <p>pedropedritoy@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="dato-contacto">
+                        <span class="icono">🏁</span>
+                        <div>
+                            <strong>Mi pasión</strong>
+                            <p>Los coches, las motos y la velocidad.</p>
+                        </div>
+                    </div>
+
+                    <div class="frase-contacto">
+                        "La pasión por el motor nunca se apaga."
+                    </div>
+                </div>
+
+                <form class="formulario-contacto"
+                      action="mailto:TU_CORREO@ejemplo.com"
+                      method="post"
+                      enctype="text/plain">
+
+                    <h2>ENVÍAME UN MENSAJE</h2>
+
+                    <label for="nombre">Tu nombre</label>
+                    <input type="text" id="nombre" name="Nombre"
+                           placeholder="¿Cómo te llamas?" required>
+
+                    <label for="email">Tu correo electrónico</label>
+                    <input type="email" id="email" name="Correo"
+                           placeholder="ejemplo@correo.com" required>
+
+                    <label for="asunto">Asunto</label>
+                    <input type="text" id="asunto" name="Asunto"
+                           placeholder="¿De qué quieres hablar?" required>
+
+                    <label for="mensaje">Tu mensaje</label>
+                    <textarea id="mensaje" name="Mensaje" rows="5"
+                              placeholder="Escribe aquí tu mensaje..."
+                              required></textarea>
+
+                    <button type="submit">ENVIAR MENSAJE →</button>
+
+                </form>
+
+            </div>
+
+            <a class="volver-inicio" href="index.html">
+                ← VOLVER AL INICIO
+            </a>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
+```
